@@ -99,3 +99,11 @@ With the local server running, use a second terminal for `npm test` and `npm run
 | Upload fails | Check FFprobe, the bucket limits and the hosted admin origin. |
 | Project missing from Home | Publish it, enable Featured and show Selected Work. |
 | Need to customize the design | Start in [src/components](src/components) and [global styles](src/app/globals.css). Replace [icon.svg](src/app/icon.svg) with your own branding. |
+
+## Contributing
+
+Found a bug or want to improve the editor? Open an issue or send a pull request from your fork. The [contribution guide](CONTRIBUTING.md) explains how to set up a development copy, test changes and submit a pull request.
+
+## License
+
+Portfolio CMS is available under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the software.

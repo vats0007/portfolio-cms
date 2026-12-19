@@ -1,4 +1,4 @@
-// From game-portfolio: node --env-file=.env.local tests/storage.test.mjs --live
+// From the repository root: node --env-file=.env.local tests/storage.test.mjs --live
 // Only --live contacts Supabase. Use a local terminal, never paste credentials in chat.
 import { inspect, register, removeObject } from "../src/lib/media-storage.mjs";
 import { usage, problem } from "../src/lib/media.mjs";
