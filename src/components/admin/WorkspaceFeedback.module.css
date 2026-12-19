@@ -1,0 +1,43 @@
+.region {
+  position: fixed;
+  z-index: 50;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: 1rem;
+  width: min(26rem, calc(100vw - 2rem));
+  pointer-events: none;
+}
+.notice {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+  padding: .6rem .6rem .6rem 1rem;
+  font: 500 .9rem/1.5 var(--font-body);
+  overflow-wrap: anywhere;
+  background: #37472f;
+  color: white;
+  border-radius: .5rem;
+  box-shadow: 0 6px 24px #292d2526;
+  pointer-events: auto;
+}
+.notice[data-error=true] { background: #803426; }
+.notice button {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  border: none;
+  border-radius: .3rem;
+  color: inherit;
+  font-size: 1.4rem;
+  background: #ffffff12;
+  cursor: pointer;
+}
+button.remove { color: #8b3729; }
+dialog.confirm {
+  width: min(26rem, 92vw);
+  max-height: 90svh;
+  overflow-wrap: anywhere;
+  margin: auto;
+}
+.confirm > div { display: flex; justify-content: flex-end; gap: .75rem; flex-wrap: wrap; }
+.confirm button.accept { background: #883526; color: white; }

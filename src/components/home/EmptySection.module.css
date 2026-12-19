@@ -1,0 +1,17 @@
+.section {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 5vw, 4rem);
+  border-bottom: var(--border-subtle);
+  scroll-margin-top: 5.5rem;
+}
+
+.section h2 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  text-wrap: balance;
+}
+
+.section p {
+  margin-top: .75rem;
+  color: var(--color-caption);
+}

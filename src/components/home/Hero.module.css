@@ -1,0 +1,170 @@
+.hero {
+  /* Match the header's minimum height and its bottom border. */
+  --header-height: calc(4rem + 1px);
+  display: grid;
+  align-items: center;
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-block: 3rem 4rem;
+  border-bottom: var(--border-subtle);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.label,
+.caption {
+  color: var(--color-caption);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  letter-spacing: 0.05rem;
+}
+
+.label {
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 2rem;
+  line-height: 2.25rem;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.description {
+  max-width: 65ch;
+  color: var(--color-caption);
+  font-size: 1rem;
+  line-height: 1.625rem;
+  text-wrap: pretty;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 0.0125rem;
+  text-decoration: none;
+}
+
+.figure {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+  margin: 0;
+  padding-top: 0.5rem;
+}
+
+.artwork {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--color-surface-muted);
+  color: var(--color-caption);
+  text-align: center;
+}
+
+.caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.caption > span:first-child {
+  font-style: italic;
+}
+
+.featuredLabel,
+.year {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    --header-height: calc(5rem + 1px);
+    padding-block: 4rem 6rem;
+  }
+
+  .inner {
+    gap: 2rem;
+  }
+
+  .title {
+    font-size: 4.5rem;
+    line-height: 4.875rem;
+  }
+
+  .description {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .figure {
+    gap: 0.5rem;
+    padding-top: 0;
+  }
+
+  .featuredLabel,
+  .year {
+    display: inline;
+  }
+
+  .year {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: 6rem 8rem;
+  }
+
+  .inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .content {
+    gap: 1.5rem;
+    padding-inline-end: 1.5rem;
+  }
+
+  .title {
+    font-size: 5.5rem;
+    line-height: 5.875rem;
+  }
+
+  .cta {
+    margin-top: 0.5rem;
+  }
+
+  .artwork {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.artwork { position:relative; }
+.artwork img { object-fit:cover; }
+
+.inner[data-artwork=false] { grid-template-columns: minmax(0,1fr); }
+.inner[data-artwork=false] .content { max-width: 68rem; }

@@ -1,0 +1,100 @@
+.section {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-block: var(--section-spacing);
+  border-bottom: var(--border-subtle);
+  scroll-margin-top: calc(4rem + 1px);
+}
+
+.label {
+  margin-bottom: 0.25rem;
+  color: var(--color-caption);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 1.75rem;
+  line-height: 2.125rem;
+  letter-spacing: -0.02em;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 0.0125rem;
+  text-decoration: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem;
+  margin-top: 1rem;
+  padding-top: 2rem;
+  border-top: var(--border-subtle);
+}
+
+@media (width < 768px) {
+  /* Let the heading and link be separate flex items inside Container. */
+  .section > div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header {
+    display: contents;
+  }
+
+  .link {
+    order: 1;
+    align-self: flex-start;
+    margin-top: 2rem;
+  }
+}
+
+@media (width < 1024px) {
+  .grid > article + article {
+    padding-top: 2rem;
+    border-top: var(--border-subtle);
+  }
+}
+
+@media (min-width: 768px) {
+  .section {
+    scroll-margin-top: calc(5rem + 1px);
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .title {
+    font-size: 3rem;
+    line-height: 3.375rem;
+  }
+
+  .grid {
+    gap: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 3rem;
+    margin-top: 1.5rem;
+    padding-top: 3rem;
+  }
+}

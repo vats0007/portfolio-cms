@@ -1,0 +1,8 @@
+.preview, .text, .fallback { display:grid; gap:.6rem; min-width:0; }
+.card { border:var(--border-subtle); border-radius:.5rem; overflow:hidden; max-width:32rem; }
+.preview .card img,.fallback { width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; border-radius:0; }
+.fallback { background:#293526; color:#faf9f4; padding:1rem; align-content:center; }
+.fallback span { color:#dbe5c3; }
+.text { padding:1rem; gap:.35rem; }
+.text strong,.text p { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+.actions { display:flex; gap:.5rem; flex-wrap:wrap; }

@@ -1,0 +1,2 @@
+.custom { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr); gap:1.5rem; padding-block:clamp(2rem,5vw,5rem); border-top:var(--border-subtle); }
+.custom h2 { font:500 clamp(1.75rem,3.4vw,3rem)/1.15 var(--font-heading); overflow-wrap:anywhere; }

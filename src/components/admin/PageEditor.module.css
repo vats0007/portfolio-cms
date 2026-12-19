@@ -1,0 +1,9 @@
+.bar { position:sticky; top:0; z-index:2; padding:.8rem 0; background:var(--color-background); border-bottom:var(--border-subtle); }
+.bar span { margin-right:auto; color:var(--color-caption); }
+.sections { border:0; min-width:0; padding:0; display:grid; gap:1rem; grid-template-columns:minmax(0,1fr); }
+.section { background:var(--color-surface); border:var(--border-subtle); padding:clamp(.85rem,2vw,1.6rem); border-radius:.45rem; }
+.section summary { cursor:pointer; padding:.75rem 0; font:500 1.35rem var(--font-heading); }
+.section small { text-transform:capitalize; letter-spacing:.04em; }
+.section details[open] summary { margin-bottom:1rem; border-bottom:var(--border-subtle); }
+@media(max-height:540px) { .bar { position:static; } }
+.hint { color: #80401c; font-size: .9rem; margin-top: .5rem; max-width: 65ch; }
