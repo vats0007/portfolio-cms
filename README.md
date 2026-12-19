@@ -1,5 +1,7 @@
 # Portfolio CMS
 
+> **AI disclosure** — OpenAI Codex generated substantial portions of the code, tests, and documentation for Portfolio CMS under human direction.
+
 Build your own portfolio with a built-in editor for game projects, artwork, videos and your résumé. Set it up once, then update the site from your browser. Each installation runs one portfolio with its own Supabase project.
 
 **What visitors see** — Home, Projects, About and Contact pages, plus a case study for each published game. Each case study can include your role, contributions, development process, technical decisions and galleries.
