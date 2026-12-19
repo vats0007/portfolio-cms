@@ -1,6 +1,6 @@
 # Container setup and verification
 
-Run from the game-portfolio repository root. The Dockerfile builds with Node 24 and runs Next as an unprivileged user with Sharp, FFprobe and fonts for sharing cards. The build context excludes local environment files and dependencies. Docker builds require network access for packages and Google Fonts.
+Run from the portfolio-cms repository root. The Dockerfile builds with Node 24 and runs Next as an unprivileged user with Sharp, FFprobe and fonts for sharing cards. The build context excludes local environment files and dependencies. Docker builds require network access for packages and Google Fonts.
 
 | Variable | Build | Runtime |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Game Developer Portfolio
+# Portfolio CMS
 
 Build your own portfolio with a built-in editor for game projects, artwork, videos and your résumé. Set it up once, then update the site from your browser. Each installation runs one portfolio with its own Supabase project.
 
